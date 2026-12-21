@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Villa Mare | Estudios y apartamentos en Playa del Carmen Centro</title>
+<meta name="description" content="Condominio hotel vacacional en el Centro de Playa del Carmen: apartamentos con dormitorio privado y estudios con cocineta y cama queen. Reserva por WhatsApp.">
+<meta name="keywords" content="hotel Playa del Carmen centro, departamentos vacacionales Playa del Carmen, estudios vacacionales Playa del Carmen, condohotel, cocineta, cama queen size">
+<meta name="theme-color" content="#071A40">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Villa Mare">
+<meta property="og:title" content="Villa Mare | Vive donde todos vacacionan">
+<meta property="og:description" content="Estudios y apartamentos en el Centro de Playa del Carmen con cama queen size y cocineta con barra desayunadora.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Villa Mare",
+  "description": "Condominio hotel vacacional en el Centro de Playa del Carmen con estudios monoambiente y apartamentos con cama queen size y cocineta con barra desayunadora.",
+  "telephone": "+52 998 195 4780",
+  "logo": "assets/logo.png",
+  "image": "assets/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle 6 Norte Bis 229, Centro",
+    "postalCode": "77710",
+    "addressLocality": "Playa del Carmen",
+    "addressRegion": "Quintana Roo",
+    "addressCountry": "MX"
+  },
+  "sameAs": ["https://www.instagram.com/villamarecondos"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "¿Qué tipos de habitación hay?", "acceptedAnswer": {"@type": "Answer", "text": "Apartamentos con dormitorio privado y cama queen, sala estancia con sofá cama y cocineta con barra desayunadora; y estudios monoambiente con cama queen, cocineta con barra desayunadora y baño privado."} },
+    {"@type": "Question", "name": "¿Las habitaciones tienen cocina?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: cocineta con barra desayunadora."} },
+    {"@type": "Question", "name": "¿Los estudios tienen baño privado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí."} },
+    {"@type": "Question", "name": "¿Cómo reservo?", "acceptedAnswer": {"@type": "Answer", "text": "Por WhatsApp o llamando al +52 998 195 4780."} },
+    {"@type": "Question", "name": "¿En qué horario atienden?", "acceptedAnswer": {"@type": "Answer", "text": "De 8:00 a.m. a 11:00 p.m."} },
+    {"@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": {"@type": "Answer", "text": "Calle 6 Norte Bis 229, Centro, Playa del Carmen, Quintana Roo."} }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Símbolos SVG reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-shell" viewBox="0 0 24 24"><path d="M12 3C5.5 3 2 8.5 2 14.5L22 14.5C22 8.5 18.5 3 12 3Z M12 3V14.5 M7.5 4.8L9 14.5 M16.5 4.8L15 14.5 M4 10.5L6 14.5 M20 10.5L18 14.5 M9 18h6 M10.5 21h3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C8.84 3 3 8.8 3 15.96c0 2.28.6 4.5 1.74 6.46L3 29l6.76-1.7a13.1 13.1 0 0 0 6.28 1.6C23.2 28.9 29 23.1 29 15.96 29 8.8 23.2 3 16.04 3Zm0 23.7c-1.96 0-3.88-.52-5.56-1.5l-.4-.24-4.02 1 1.06-3.9-.26-.4a10.6 10.6 0 0 1-1.64-5.7c0-5.9 4.82-10.7 10.8-10.7 5.9 0 10.7 4.8 10.7 10.7 0 5.9-4.8 10.74-10.68 10.74Zm5.9-8c-.32-.16-1.9-.94-2.2-1.04-.3-.1-.5-.16-.72.16-.2.32-.84 1.04-1.02 1.26-.2.2-.38.24-.7.08-.32-.16-1.36-.5-2.58-1.6-.96-.84-1.6-1.9-1.8-2.2-.18-.32 0-.5.14-.66.14-.14.32-.38.48-.56.16-.2.2-.32.32-.54.1-.2.06-.4-.02-.56-.08-.16-.72-1.74-1-2.38-.26-.62-.52-.54-.72-.54h-.6c-.2 0-.56.08-.84.4-.3.32-1.12 1.1-1.12 2.68 0 1.58 1.14 3.1 1.3 3.32.16.2 2.26 3.4 5.46 4.76.76.34 1.36.54 1.82.7.76.24 1.46.2 2 .12.62-.1 1.9-.78 2.16-1.52.26-.76.26-1.4.18-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15 M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z M12 12.5a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+</svg>
+
+<!-- CARGADOR -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld-curtain ld-top"></div>
+  <div class="ld-curtain ld-bot"></div>
+  <div class="ld-center">
+    <div class="ld-medal">
+      <svg class="ld-ring" viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="74" pathLength="1"/></svg>
+      <img src="assets/logo.png" alt="Logotipo de Villa Mare" width="132" height="132">
+    </div>
+    <div class="ld-count" aria-hidden="true"><span id="ldNum">000</span><small>%</small></div>
+    <p class="ld-text">Preparando tu Caribe…</p>
+    <svg class="ld-wave" viewBox="0 0 240 24" aria-hidden="true"><path d="M0 12q15-14 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<!-- MEDIDOR DE MAREA -->
+<div class="tide" aria-hidden="true">
+  <div class="tide-fill" id="tideFill"><i class="tide-wave"></i></div>
+  <span class="tide-dot" id="tideDot"><b id="tideLabel">Inicio</b></span>
+</div>
+
+<!-- ENCABEZADO -->
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#inicio" aria-label="Villa Mare, ir al inicio">
+    <span class="medal"><img src="assets/logo.png" alt="Logotipo de Villa Mare" width="48" height="48"></span>
+    <span class="brand-name">Villa Mare</span>
+  </a>
+  <nav class="nav-d" aria-label="Navegación principal">
+    <a href="#habitaciones">Habitaciones</a>
+    <a href="#dia">Un día</a>
+    <a href="#amenidades">Amenidades</a>
+    <a href="#caribe">Playa</a>
+    <a href="#galeria">Galería</a>
+    <a href="#reservar">Reservar</a>
+  </nav>
+  <a class="btn btn-gold btn-sm" href="#reservar" data-wa data-msg="Hola Villa Mare, quiero información para reservar."><span>Reservar</span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#habitaciones" style="--d:1">Habitaciones</a>
+    <a href="#dia" style="--d:2">Un día</a>
+    <a href="#amenidades" style="--d:3">Amenidades</a>
+    <a href="#caribe" style="--d:4">Playa</a>
+    <a href="#galeria" style="--d:5">Galería</a>
+    <a href="#reservar" style="--d:6">Reservar</a>
+  </nav>
+  <p class="menu-foot">Calle 6 Norte Bis 229, Centro · Playa del Carmen<br>Atención de 8:00 a 23:00</p>
+</div>
+
+<main id="top">
+
+<!-- 1 · HERO -->
+<section class="hero-pin" id="inicio" data-scrub="pin" data-label="Inicio" aria-labelledby="h1">
+  <div class="hero-stage" id="heroStage">
+    <div class="hero-scene" id="heroScene">
+      <div class="layer sky"></div>
+      <div class="layer night"></div>
+      <div class="layer" data-depth="4"><div class="stars" id="heroStars"></div></div>
+      <div class="layer" data-depth="8">
+        <div class="sun-wrap">
+          <div class="sun-halo"></div>
+          <div class="sun-rays"></div>
+          <div class="sun-disc"></div>
+        </div>
+      </div>
+      <div class="layer" data-depth="12">
+        <svg class="mount" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 220V150c60-30 110-60 170-48 60 12 90 52 160 56 70 4 100-34 140-30 40 4 60 40 60 72z" fill="#0A2554"/>
+          <path d="M1440 220V140c-50-34-110-56-170-40-60 16-80 54-150 58-70 4-90-26-130-22-30 4-44 30-44 84z" fill="#0A2554"/>
+          <path d="M0 220V176c70-26 130-20 200 0s120 20 160 44z" fill="#071A40"/>
+          <path d="M1440 220V170c-60-22-110-14-180 4s-110 20-150 46z" fill="#071A40"/>
+        </svg>
+      </div>
+      <div class="layer" data-depth="14">
+        <div class="sea">
+          <div class="sun-bars" aria-hidden="true">
+            <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i>
+          </div>
+        </div>
+      </div>
+      <div class="layer" data-depth="16"><div class="wave w1"><svg viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0V200H0Z" fill="#12408A"/><path d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0" fill="none" stroke="#F7D27A" stroke-width="3" stroke-opacity=".8"/></svg></div></div>
+      <div class="layer" data-depth="20"><div class="wave w2"><svg viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0V200H0Z" fill="#0C2D6A"/><path d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0" fill="none" stroke="#F7D27A" stroke-width="2.5" stroke-opacity=".6"/></svg></div></div>
+      <div class="layer" data-depth="24"><div class="wave w3"><svg viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0V200H0Z" fill="#071A40"/><path d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0" fill="none" stroke="#F7D27A" stroke-width="2" stroke-opacity=".45"/></svg></div></div>
+      <div class="layer" data-depth="22">
+        <svg class="palm palm-l" viewBox="0 0 300 600" aria-hidden="true">
+          <path d="M156 600C150 470 140 300 128 74" fill="none" stroke="#071A40" stroke-width="14" stroke-linecap="round"/>
+          <path d="M165 600C158 470 148 300 136 74" fill="none" stroke="#071A40" stroke-width="6" stroke-linecap="round"/>
+          <g class="fronds" fill="#071A40">
+            <path transform="translate(130 74) rotate(-165)" d="M0 0C35-38 85-40 135 4C88-12 40-10 0 0Z"/>
+            <path transform="translate(130 74) rotate(-130)" d="M0 0C35-38 85-40 135 4C88-12 40-10 0 0Z"/>
+            <path transform="translate(130 74) rotate(-95)" d="M0 0C35-38 85-40 120 -2C85-14 40-10 0 0Z"/>
+            <path transform="translate(130 74) rotate(-55)" d="M0 0C35-38 85-40 135 4C88-12 40-10 0 0Z"/>
+            <path transform="translate(130 74) rotate(-18)" d="M0 0C35-38 85-40 135 14C88-8 40-10 0 0Z"/>
+            <path transform="translate(130 74) rotate(22)" d="M0 0C35-38 85-34 125 24C84 0 40-8 0 0Z"/>
+            <path transform="translate(130 74) rotate(160) scale(1 -1)" d="M0 0C35-38 85-34 125 24C84 0 40-8 0 0Z"/>
+          </g>
+        </svg>
+        <svg class="palm palm-r" viewBox="0 0 300 600" aria-hidden="true">
+          <path d="M150 600C156 470 166 300 178 74" fill="none" stroke="#071A40" stroke-width="14" stroke-linecap="round"/>
+          <g class="fronds" fill="#071A40">
+            <path transform="translate(178 74) rotate(-165)" d="M0 0C35-38 85-40 135 4C88-12 40-10 0 0Z"/>
+            <path transform="translate(178 74) rotate(-125)" d="M0 0C35-38 85-40 135 4C88-12 40-10 0 0Z"/>
+            <path transform="translate(178 74) rotate(-85)" d="M0 0C35-38 85-40 120 -2C85-14 40-10 0 0Z"/>
+            <path transform="translate(178 74) rotate(-45)" d="M0 0C35-38 85-40 135 4C88-12 40-10 0 0Z"/>
+            <path transform="translate(178 74) rotate(-10)" d="M0 0C35-38 85-40 135 14C88-8 40-10 0 0Z"/>
+            <path transform="translate(178 74) rotate(25)" d="M0 0C35-38 85-34 125 24C84 0 40-8 0 0Z"/>
+          </g>
+        </svg>
+      </div>
+      <div class="layer" data-depth="6">
+        <svg class="gull g1" viewBox="0 0 44 20" aria-hidden="true"><path d="M2 12Q11 0 22 11Q33 0 42 12" fill="none" stroke="#071A40" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <svg class="gull g2" viewBox="0 0 44 20" aria-hidden="true"><path d="M2 12Q11 0 22 11Q33 0 42 12" fill="none" stroke="#071A40" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <svg class="gull g3" viewBox="0 0 44 20" aria-hidden="true"><path d="M2 12Q11 0 22 11Q33 0 42 12" fill="none" stroke="#071A40" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </div>
+      <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="hero-copy" id="heroCopy">
+      <p class="eyebrow eyebrow-light">Condominio hotel · Playa del Carmen</p>
+      <h1 id="h1"><span class="ln"><span class="tx">Vive donde</span></span><span class="ln"><em class="tx">todos vacacionan.</em></span></h1>
+      <p class="hero-sub">Estudios y apartamentos en el Centro de Playa del Carmen, con cama queen size, cocineta con barra desayunadora y tu propio ritmo de Caribe.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#reservar" data-wa data-msg="Hola Villa Mare, quiero información para reservar mi estancia en Playa del Carmen."><span>Quiero mi estancia en Playa</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost-light" href="#habitaciones"><span>Ver las habitaciones</span></a>
+      </div>
+    </div>
+    <ul class="chips" aria-label="Lo esencial">
+      <li class="chip" style="--d:0">Cama queen size</li>
+      <li class="chip" style="--d:1">Cocineta con barra desayunadora</li>
+      <li class="chip" style="--d:2">Atención 8:00–23:00</li>
+    </ul>
+    <a class="cue" href="#manifiesto" aria-label="Desliza para continuar"><span>Desliza</span><i></i></a>
+  </div>
+</section>
+
+<!-- 2 · CINTA DORADA -->
+<div class="ribbon" aria-label="Estudios, apartamentos, cama queen size, cocineta con barra desayunadora en Playa del Carmen">
+  <div class="ribbon-track" id="ribbonTrack">
+    <div class="ribbon-group">
+      <span>Estudios</span><svg><use href="#i-shell"/></svg><span>Apartamentos</span><svg><use href="#i-shell"/></svg><span>Cama queen size</span><svg><use href="#i-shell"/></svg><span>Cocineta con barra desayunadora</span><svg><use href="#i-shell"/></svg><span>Playa del Carmen</span><svg><use href="#i-shell"/></svg><span>Vive donde todos vacacionan</span><svg><use href="#i-shell"/></svg>
+    </div>
+    <div class="ribbon-group" aria-hidden="true">
+      <span>Estudios</span><svg><use href="#i-shell"/></svg><span>Apartamentos</span><svg><use href="#i-shell"/></svg><span>Cama queen size</span><svg><use href="#i-shell"/></svg><span>Cocineta con barra desayunadora</span><svg><use href="#i-shell"/></svg><span>Playa del Carmen</span><svg><use href="#i-shell"/></svg><span>Vive donde todos vacacionan</span><svg><use href="#i-shell"/></svg>
+    </div>
+  </div>
+</div>
+
+<!-- 3 · MANIFIESTO -->
+<section class="manifesto" id="manifiesto" data-label="Bienvenida" aria-labelledby="manifiestoTitulo">
+  <div class="wrap manifesto-grid">
+    <div class="manifesto-copy">
+      <p class="eyebrow rv">Bienvenido a Villa Mare</p>
+      <h2 id="manifiestoTitulo" class="manifesto-text" data-words>Un condominio hotel donde llegas a un <em class="hl">departamento</em>, no a un cuarto. Cama queen, cocineta y un <em class="hl">patio tropical</em> para vivir <em class="hl">Playa del Carmen</em> como quien vive aquí.</h2>
+      <div class="rv"><a class="btn btn-navy" href="#habitaciones"><span>Quiero conocer Villa Mare</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="manifesto-media" data-scrub="view" id="manMedia">
+      <div class="arch rv">
+        <img class="par" data-par="1" src="assets/img/002-whatsapp-image-20261220-125448.jpg" alt="Patio tropical con plantas y andador de piedra en Villa Mare, Playa del Carmen" loading="lazy" style="object-position:50% 55%">
+      </div>
+      <figure class="mini-photo rv" data-par-wrap>
+        <img class="par" data-par="-1.4" src="assets/img/020-whatsapp-image-20261220-125452.jpg" alt="Patio de Villa Mare con luces cálidas por la noche" loading="lazy">
+      </figure>
+      <div class="coin-wrap" aria-hidden="true">
+        <svg class="coin-ring" viewBox="0 0 200 200"><defs><path id="ringPath" d="M100 100m-82 0a82 82 0 1 1 164 0a82 82 0 1 1-164 0"/></defs><text><textPath href="#ringPath" startOffset="0">VILLA MARE · CONDOMINIO HOTEL · PLAYA DEL CARMEN ·</textPath></text></svg>
+        <div class="coin"><div class="coin-face f"><img src="assets/logo.png" alt="" width="96" height="96"></div><div class="coin-face b"><img src="assets/logo.png" alt="" width="96" height="96"></div><div class="coin-edge"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · HABITACIONES -->
+<section class="rooms" id="habitaciones" data-label="Habitaciones" aria-labelledby="roomsTitulo">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow rv">Dos tipos de habitación</p>
+      <h2 id="roomsTitulo" class="rv">Elige tu forma de <em>quedarte</em></h2>
+      <p class="lead rv">Dos tipos de habitación, una misma idea: comodidad tipo departamento a un paso del Caribe.</p>
+    </header>
+    <div class="seg rv" role="tablist" aria-label="Tipo de habitación" id="seg">
+      <span class="seg-thumb" aria-hidden="true"></span>
+      <button role="tab" id="tab-ap" aria-selected="true" aria-controls="panel-ap" class="seg-btn">Apartamento</button>
+      <button role="tab" id="tab-es" aria-selected="false" aria-controls="panel-es" class="seg-btn" tabindex="-1">Estudio</button>
+    </div>
+
+    <div class="panel" id="panel-ap" role="tabpanel" aria-labelledby="tab-ap">
+      <div class="panel-grid">
+        <div class="ph-grid ap">
+          <figure class="ph ph-tall" data-tilt style="--k:0"><div class="mask"><img src="assets/img/007-whatsapp-image-20261220-125450.jpg" alt="Dormitorio con cama queen size y macramé en un apartamento de Villa Mare" loading="lazy"></div></figure>
+          <figure class="ph ph-a" data-tilt style="--k:1"><div class="mask"><img src="assets/img/006-whatsapp-image-20261220-125450.jpg" alt="Sala estancia con sofá cama y macramé en un apartamento de Villa Mare" loading="lazy"></div></figure>
+          <figure class="ph ph-b" data-tilt style="--k:2"><div class="mask"><img src="assets/img/005-whatsapp-image-20261220-125449.jpg" alt="Cocineta con barra desayunadora de granito y platos azules" loading="lazy"></div></figure>
+        </div>
+        <div class="panel-info">
+          <p class="eyebrow">Estilo departamento</p>
+          <h3>Apartamento: tu casa en el Caribe</h3>
+          <p>Dormitorio privado con cama queen size, sala estancia con sofá cama y cocineta con barra desayunadora. Espacio para estirarte, cocinar algo rico y cerrar la puerta de tu cuarto.</p>
+          <ul class="checks">
+            <li style="--k:0"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Dormitorio privado</li>
+            <li style="--k:1"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Cama queen size</li>
+            <li style="--k:2"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Sala estancia con sofá cama</li>
+            <li style="--k:3"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Cocineta con barra desayunadora</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-es" role="tabpanel" aria-labelledby="tab-es" hidden>
+      <div class="panel-grid">
+        <div class="ph-grid es">
+          <figure class="ph ph-wide" data-tilt style="--k:0"><div class="mask"><img src="assets/img/010-whatsapp-image-20261220-125451.jpg" alt="Estudio monoambiente con sala y cocineta en un solo espacio en Villa Mare" loading="lazy"></div></figure>
+          <figure class="ph ph-c" data-tilt style="--k:1"><div class="mask"><img src="assets/img/012-whatsapp-image-20261220-125451.jpg" alt="Cocineta con barra desayunadora y banquillos en un estudio de Villa Mare" loading="lazy"></div></figure>
+          <figure class="ph ph-d" data-tilt style="--k:2"><div class="mask"><img src="assets/img/008-whatsapp-image-20261220-125450.jpg" alt="Baño con lavabo de granito en Villa Mare" loading="lazy"></div></figure>
+        </div>
+        <div class="panel-info">
+          <p class="eyebrow">Estudio monoambiente</p>
+          <h3>Estudio: todo en un solo espacio, a tu manera</h3>
+          <p>Monoambiente con cama queen size, cocineta con barra desayunadora y baño privado. Para vivir Playa ligero: salir temprano, volver al fresco.</p>
+          <ul class="checks">
+            <li style="--k:0"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Cama queen size</li>
+            <li style="--k:1"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Cocineta con barra desayunadora</li>
+            <li style="--k:2"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Baño privado</li>
+            <li style="--k:3"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1"/></svg>Un solo ambiente, cero estorbos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="rooms-cta rv">
+      <a class="btn btn-gold" id="roomCta" href="#reservar" data-wa data-msg="Hola Villa Mare, quiero información para reservar un apartamento."><span id="roomCtaTxt">Estoy listo para reservar mi apartamento</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · CIFRAS -->
+<section class="facts" id="esencial" data-label="Lo esencial" aria-labelledby="factsTitulo">
+  <h2 id="factsTitulo" class="sr-only">Lo esencial de Villa Mare</h2>
+  <div class="wrap facts-grid">
+    <div class="fact rv">
+      <div class="fact-num"><span data-count="2" data-pad="2">02</span></div>
+      <p>Formas de quedarte: apartamento o estudio</p>
+    </div>
+    <div class="fact rv" style="--rd:.12s">
+      <div class="fact-num"><span data-count="1">1</span></div>
+      <p>Cama queen size en cada habitación</p>
+    </div>
+    <div class="fact rv" style="--rd:.24s">
+      <div class="fact-num"><span data-count="15">15</span><small>h</small></div>
+      <p>de atención para tus reservaciones (8:00 a 23:00)</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · UN DÍA EN VILLA MARE -->
+<section class="day" id="dia" data-scrub="pin" data-label="Un día" aria-labelledby="diaTitulo">
+  <div class="day-stage" id="dayStage">
+    <div class="day-sky" aria-hidden="true">
+      <div class="day-horizon"><span class="day-sun"></span></div>
+    </div>
+    <div class="day-head wrap">
+      <p class="eyebrow">Un día en Villa Mare</p>
+      <h2 id="diaTitulo">Cada hora, <em>a tu ritmo</em></h2>
+    </div>
+    <div class="day-track" id="dayTrack">
+      <article class="dcard"><img src="assets/img/002-whatsapp-image-20261220-125448.jpg" alt="Patio tropical entre palmas y crotones al amanecer" loading="lazy"><div class="dcap"><span class="time">07:30</span><h3>Café en el patio</h3><p>Entre palmas y crotones, la mañana empieza sin prisa.</p></div></article>
+      <article class="dcard"><img src="assets/img/012-whatsapp-image-20261220-125451.jpg" alt="Cocineta con barra desayunadora y banquillos" loading="lazy"><div class="dcap"><span class="time">09:00</span><h3>Desayuno en tu barra</h3><p>Tu cocineta con barra desayunadora, para hacerlo a tu manera.</p></div></article>
+      <article class="dcard dcard-tall"><img src="assets/img/007-whatsapp-image-20261220-125450.jpg" alt="Dormitorio con cama queen size y macramé" loading="lazy"><div class="dcap"><span class="time">13:00</span><h3>Siesta con brisa</h3><p>Cama queen, macramé y ventilador de techo.</p></div></article>
+      <article class="dcard"><img src="https://images.pexels.com/photos/20192216/pexels-photo-20192216.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Playa del Carmen con mar turquesa y arena clara" loading="lazy"><div class="dcap"><span class="time">16:00</span><h3>Hora del Caribe</h3><p>El mar te espera: sal, camina y regresa cuando quieras.</p></div></article>
+      <article class="dcard"><img src="assets/img/006-whatsapp-image-20261220-125450.jpg" alt="Sala estancia con sofá cama y macramé" loading="lazy"><div class="dcap"><span class="time">19:00</span><h3>Tarde en la sala</h3><p>Sofá cama para el descanso o para el maratón.</p></div></article>
+      <article class="dcard dcard-tall"><img src="assets/img/020-whatsapp-image-20261220-125452.jpg" alt="Patio de Villa Mare con luces cálidas por la noche" loading="lazy"><div class="dcap"><span class="time">21:30</span><h3>Luces cálidas</h3><p>El patio se enciende y la noche se pone suave.</p></div></article>
+      <article class="dcard dcard-end"><img class="medal-img" src="assets/logo.png" alt="" width="80" height="80"><h3>¿Te imaginas despertando así?</h3><a class="btn btn-gold" href="#reservar" data-wa data-msg="Hola Villa Mare, quiero despertar en Playa del Carmen. ¿Me comparten disponibilidad?"><span>Quiero despertar así</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></article>
+    </div>
+    <div class="day-progress" aria-hidden="true"><i id="dayBar"></i><span>07:30</span><span>09:00</span><span>13:00</span><span>16:00</span><span>19:00</span><span>21:30</span></div>
+  </div>
+</section>
+
+<!-- 7 · AMENIDADES -->
+<section class="amen" id="amenidades" data-label="Amenidades" aria-labelledby="amenTitulo">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow rv">Todo lo que necesitas</p>
+      <h2 id="amenTitulo" class="rv">Pensado para que solo <em>llegues y disfrutes</em></h2>
+    </header>
+    <div class="bento">
+      <article class="tile t1 rv"><div class="tile-in dark" data-tilt><img class="tile-bg" src="assets/img/007-whatsapp-image-20261220-125450.jpg" alt="Cama queen size con macramé en Villa Mare" loading="lazy"><div class="tile-body"><svg class="ico" viewBox="0 0 48 48"><path pathLength="1" d="M5 36V12 M5 28h38v8 M43 28v-5a6 6 0 0 0-6-6H20v11 M10 22a3.5 3.5 0 1 0 0-.1"/></svg><h3>Cama queen size</h3><p>Descansa en una cama queen de verdad, con brisa de ventilador de techo.</p></div></div></article>
+      <article class="tile t2 rv" style="--rd:.08s"><div class="tile-in dark" data-tilt><img class="tile-bg" src="assets/img/005-whatsapp-image-20261220-125449.jpg" alt="Cocineta con barra desayunadora de granito" loading="lazy"><div class="tile-body"><svg class="ico" viewBox="0 0 48 48"><path pathLength="1" d="M8 20h32v18a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4Z M14 20v-4 M24 20v-8 M34 20v-4 M6 20h36"/></svg><h3>Cocineta con barra desayunadora</h3><p>Prepara tu café y desayuna como en casa.</p></div></div></article>
+      <article class="tile t3 rv" style="--rd:.16s"><div class="tile-in sandy" data-tilt><div class="tile-body"><svg class="ico" viewBox="0 0 48 48"><path pathLength="1" d="M8 22v-4a6 6 0 0 1 6-6h20a6 6 0 0 1 6 6v4 M4 34V26a4 4 0 0 1 8 0v4h24v-4a4 4 0 0 1 8 0v8 M8 34v4 M40 34v4"/></svg><h3>Sofá cama</h3><p>Sala estancia en los apartamentos.</p></div></div></article>
+      <article class="tile t4 rv"><div class="tile-in dark soft" data-tilt><img class="tile-bg" src="assets/img/008-whatsapp-image-20261220-125450.jpg" alt="Baño privado con lavabo de granito" loading="lazy"><div class="tile-body"><svg class="ico" viewBox="0 0 48 48"><path pathLength="1" d="M24 6S11 21 11 30a13 13 0 0 0 26 0C37 21 24 6 24 6Z M18 31a6 6 0 0 0 6 6"/></svg><h3>Baño privado</h3><p>En los estudios monoambiente.</p></div></div></article>
+      <article class="tile t5 rv" style="--rd:.08s"><div class="tile-in navy" data-tilt><div class="tile-body"><svg class="ico" viewBox="0 0 48 48"><path pathLength="1" d="M6 30h36 M8 30l2 10h28l2-10 M14 22c0-4 4-4 4-8 M24 22c0-4 4-4 4-8 M34 22c0-3 3-3 3-6"/></svg><h3>Cocineta equipada</h3><p>Parrilla eléctrica, microondas, frigobar, tostador y cafetera.</p></div></div></article>
+      <article class="tile t6 rv" style="--rd:.16s"><div class="tile-in sandy" data-tilt><div class="tile-body"><svg class="ico" viewBox="0 0 48 48"><circle cx="24" cy="24" r="3.5" fill="none" stroke="currentColor" stroke-width="2.4"/><g class="fan-blades"><path d="M24 20.5C20 12 26 6 33 8c3 6-2 11-6.5 13.2Z M27.5 24c8-4 14 2 12 9-6 3-11-2-13.2-6.5Z M24 27.5C28 36 22 42 15 40c-3-6 2-11 6.5-13.2Z M20.5 24C12.5 28 6.5 22 8.5 15c6-3 11 2 13.2 6.5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></g></svg><h3>Ventilador de techo</h3><p>Fresco y silencio para tu descanso.</p></div></div></article>
+      <article class="tile t7 rv"><div class="tile-in dark" data-tilt><img class="tile-bg" src="assets/img/003-whatsapp-image-20261220-125449.jpg" alt="Patio con crotones y palmas en Villa Mare" loading="lazy"><div class="tile-body"><svg class="ico" viewBox="0 0 48 48"><path pathLength="1" d="M24 44V20 M24 22C14 22 8 14 8 6c10 0 16 6 16 16 M24 26c9 0 15-6 16-14-9 0-16 5-16 14 M14 44h20"/></svg><h3>Patio tropical</h3><p>Verde, sombra y una mesa para compartir.</p></div></div></article>
+    </div>
+    <div class="center rv">
+      <a class="btn btn-navy" href="#reservar" data-wa data-msg="Hola Villa Mare, quiero saber qué incluye mi habitación."><span>Quiero saber qué incluye mi habitación</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · EL CARIBE SE ABRE -->
+<section class="expand" id="caribe" data-scrub="pin" data-label="Playa" aria-labelledby="caribeTitulo">
+  <div class="expand-stage" id="expandStage">
+    <div class="outline" aria-hidden="true"><span class="ol ol-1">PLAYA</span><span class="ol ol-2">DEL CARMEN</span></div>
+    <figure class="expand-media" id="expandMedia">
+      <img id="expandImg" src="https://images.pexels.com/photos/20192216/pexels-photo-20192216.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400" alt="Playa del Carmen con mar turquesa y arena clara" loading="lazy">
+      <div class="expand-shade" id="expandShade"></div>
+    </figure>
+    <div class="expand-text" id="expandText">
+      <h2 id="caribeTitulo">El mar hace el resto.</h2>
+      <p>Sal a caminar, vuelve al fresco de tu patio.</p>
+      <a class="btn btn-gold" href="https://maps.app.goo.gl/1WHraNLuvLo3iVM2A?g_st=aw" target="_blank" rel="noopener"><span>Quiero ver cómo llegar</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a>
+      <small>Imagen referencial de Playa del Carmen</small>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · VECINDARIO -->
+<section class="hood" id="vecindario" data-label="Vecindario" aria-labelledby="hoodTitulo">
+  <div class="starfield" id="hoodStars" aria-hidden="true"></div>
+  <div class="wrap hood-grid">
+    <div class="hood-left">
+      <p class="eyebrow eyebrow-light rv">Centro de Playa del Carmen</p>
+      <h2 id="hoodTitulo" class="rv">La Quinta Avenida, la playa y <em>tú en medio</em>.</h2>
+      <p class="lead rv">Villa Mare está en el Centro de Playa del Carmen, el corazón del movimiento: restaurantes, tiendas, música y el mar a la vuelta.</p>
+      <div class="rv"><a class="btn btn-gold" href="https://maps.app.goo.gl/1WHraNLuvLo3iVM2A?g_st=aw" target="_blank" rel="noopener"><span>Cómo llegar</span><svg width="20" height="20"><use href="#i-pin"/></svg></a></div>
+    </div>
+    <div class="route" id="route" data-scrub="view">
+      <div class="route-base" aria-hidden="true"></div>
+      <div class="route-line" id="routeLine" aria-hidden="true"></div>
+      <div class="node lit" data-node>
+        <span class="dot"><i class="radar"></i></span>
+        <div class="node-card rv"><p class="eyebrow eyebrow-light">Aquí estás</p><h3>Villa Mare</h3><p>Calle 6 Norte Bis 229, Centro</p></div>
+      </div>
+      <div class="node" data-node>
+        <span class="dot"></span>
+        <figure class="node-photo tilt-l rv" data-par-wrap><div class="mask"><img src="https://images.pexels.com/photos/16891201/pexels-photo-16891201.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Calle con restaurantes en el Centro de Playa del Carmen" loading="lazy"></div><figcaption><h3>Quinta Avenida</h3><span>Imagen referencial</span></figcaption></figure>
+      </div>
+      <div class="node" data-node>
+        <span class="dot"></span>
+        <figure class="node-photo tilt-r rv" data-par-wrap><div class="mask"><img src="https://images.pexels.com/photos/16146737/pexels-photo-16146737.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Muelle y costa de Playa del Carmen" loading="lazy"></div><figcaption><h3>La playa</h3><span>Imagen referencial</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · GALERÍA -->
+<section class="gallery" id="galeria" data-label="Galería" aria-labelledby="galTitulo">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow rv">Galería viva</p>
+      <h2 id="galTitulo" class="rv">Mira Villa Mare <em>por dentro</em></h2>
+    </header>
+  </div>
+  <div class="gal-row" data-dir="l">
+    <div class="gal-track">
+      <button class="g-item" data-i="0" style="--ar:16/9" aria-label="Ampliar: patio tropical"><img src="assets/img/002-whatsapp-image-20261220-125448.jpg" alt="Patio tropical con plantas y andador de piedra en Villa Mare" loading="lazy"></button>
+      <button class="g-item" data-i="1" style="--ar:16/9" aria-label="Ampliar: cocineta con barra desayunadora"><img src="assets/img/005-whatsapp-image-20261220-125449.jpg" alt="Cocineta con barra desayunadora de granito y platos azules" loading="lazy"></button>
+      <button class="g-item" data-i="2" style="--ar:9/16" aria-label="Ampliar: dormitorio con cama queen"><img src="assets/img/007-whatsapp-image-20261220-125450.jpg" alt="Dormitorio con cama queen size y macramé" loading="lazy"></button>
+      <button class="g-item" data-i="3" style="--ar:16/10" aria-label="Ampliar: estudio monoambiente"><img src="assets/img/010-whatsapp-image-20261220-125451.jpg" alt="Estudio monoambiente con sala y cocineta en un solo espacio" loading="lazy"></button>
+      <button class="g-item" data-i="4" style="--ar:4/3" aria-label="Ampliar: cocineta equipada"><img src="assets/img/015-whatsapp-image-20261220-125452.jpg" alt="Cocineta con microondas, frigobar y tostador" loading="lazy"></button>
+    </div>
+  </div>
+  <div class="gal-row" data-dir="r">
+    <div class="gal-track">
+      <button class="g-item" data-i="5" style="--ar:3/4" aria-label="Ampliar: patio con luces cálidas"><img src="assets/img/020-whatsapp-image-20261220-125452.jpg" alt="Patio de Villa Mare con luces cálidas por la noche" loading="lazy"></button>
+      <button class="g-item" data-i="6" style="--ar:16/9" aria-label="Ampliar: patio con crotones"><img src="assets/img/003-whatsapp-image-20261220-125449.jpg" alt="Patio con crotones y palmas en Villa Mare" loading="lazy"></button>
+      <button class="g-item" data-i="7" style="--ar:16/9" aria-label="Ampliar: barra desayunadora"><img src="assets/img/012-whatsapp-image-20261220-125451.jpg" alt="Cocineta con barra desayunadora y banquillos" loading="lazy"></button>
+      <button class="g-item" data-i="8" style="--ar:16/9" aria-label="Ampliar: sala estancia"><img src="assets/img/006-whatsapp-image-20261220-125450.jpg" alt="Sala estancia con sofá cama y macramé" loading="lazy"></button>
+      <button class="g-item" data-i="9" style="--ar:3/4" aria-label="Ampliar: baño con lavabo de granito"><img src="assets/img/008-whatsapp-image-20261220-125450.jpg" alt="Baño con lavabo de granito en Villa Mare" loading="lazy"></button>
+    </div>
+  </div>
+  <div class="wrap center rv gal-cta">
+    <a class="btn btn-gold" href="#reservar" data-wa data-msg="Hola Villa Mare, quiero conocer las habitaciones en persona. ¿Me comparten disponibilidad?"><span>Quiero vivirlo en persona</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<dialog id="lb" class="lb" aria-label="Galería ampliada">
+  <button class="lb-x" id="lbClose" aria-label="Cerrar galería">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Foto anterior">&#8249;</button>
+  <figure class="lb-fig"><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Foto siguiente">&#8250;</button>
+</dialog>
+
+<!-- 11 · CÓMO RESERVAR -->
+<section class="steps" id="como-reservar" data-label="Cómo reservar" aria-labelledby="stepsTitulo">
+  <div class="wrap steps-grid">
+    <div class="steps-left">
+      <p class="eyebrow rv">Cómo reservar</p>
+      <h2 id="stepsTitulo" class="rv">Tres pasos y <em>ya estás en Playa</em></h2>
+      <div class="bignum" aria-hidden="true" id="bigNum"><span class="on">01</span><span>02</span><span>03</span></div>
+    </div>
+    <div class="steps-right" id="stepsRight">
+      <div class="steps-line" aria-hidden="true"><i id="stepsFill"></i></div>
+      <article class="step on" data-step="0"><span class="step-n">1</span><h3>Cuéntanos tus fechas</h3><p>Escríbenos por WhatsApp con tu llegada, tu salida y cuántas personas viajan.</p></article>
+      <article class="step" data-step="1"><span class="step-n">2</span><h3>Elige tu forma de quedarte</h3><p>Estudio monoambiente o apartamento con dormitorio privado: te ayudamos a escoger el que va contigo.</p></article>
+      <article class="step" data-step="2"><span class="step-n">3</span><h3>Confirma y llega a Playa</h3><p>Te confirmamos los detalles de tu reservación y solo falta que empaques el bloqueador.</p></article>
+      <div class="steps-cta rv"><a class="btn btn-gold" href="#reservar" data-wa data-msg="Hola Villa Mare, estoy listo para apartar mis fechas. ¿Me ayudan?"><span>Estoy listo, quiero apartar mis fechas</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · FAQ -->
+<section class="faq" id="faq" data-label="Preguntas" aria-labelledby="faqTitulo">
+  <div class="wrap faq-grid">
+    <div class="faq-left">
+      <p class="eyebrow rv">Preguntas frecuentes</p>
+      <h2 id="faqTitulo" class="rv">Resolvemos <em>tus dudas</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="rv"><summary>¿Qué tipos de habitación hay?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Apartamentos con dormitorio privado y cama queen, sala estancia con sofá cama y cocineta con barra desayunadora; y estudios monoambiente con cama queen, cocineta con barra desayunadora y baño privado.</p></div></div></details>
+      <details class="rv"><summary>¿Las habitaciones tienen cocina?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí: cocineta con barra desayunadora.</p></div></div></details>
+      <details class="rv"><summary>¿Los estudios tienen baño privado?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí.</p></div></div></details>
+      <details class="rv"><summary>¿Cómo reservo?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Por WhatsApp o llamando al <a href="tel:+529981954780">+52 998 195 4780</a>.</p></div></div></details>
+      <details class="rv"><summary>¿En qué horario atienden?<i aria-hidden="true"></i></summary><div class="ans"><div><p>De 8:00 a.m. a 11:00 p.m.</p></div></div></details>
+      <details class="rv"><summary>¿Dónde están?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Calle 6 Norte Bis 229, Centro, Playa del Carmen, Quintana Roo.</p></div></div></details>
+      <div class="faq-cta rv"><a class="btn btn-navy" href="#reservar" data-wa data-msg="Hola Villa Mare, tengo una duda antes de reservar."><span>Aún tengo una duda, escríbeles</span><svg width="20" height="20"><use href="#i-wa"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · RESERVA -->
+<section class="book" id="reservar" data-scrub="view" data-label="Reservar" aria-labelledby="bookTitulo">
+  <div class="dawn" aria-hidden="true">
+    <div class="dawn-sun"><div class="sun-halo"></div><div class="sun-disc"></div></div>
+    <div class="dawn-bars"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i></div>
+    <div class="wave dw"><svg viewBox="0 0 2880 200" preserveAspectRatio="none"><path d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0V200H0Z" fill="#071A40"/><path d="M0 100q180-60 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0" fill="none" stroke="#F7D27A" stroke-width="3" stroke-opacity=".7"/></svg></div>
+  </div>
+  <div class="wrap book-grid">
+    <div class="book-info">
+      <p class="eyebrow eyebrow-light rv">Amanece otra vez</p>
+      <h2 id="bookTitulo" class="rv">¿Listo para tu <em>Caribe</em>?</h2>
+      <p class="lead rv">Cuéntanos tus fechas y arma tu escapada. Te atendemos de 8:00 a 23:00.</p>
+      <ul class="contact rv">
+        <li><svg><use href="#i-phone"/></svg><div><span>Teléfono / WhatsApp</span><a href="tel:+529981954780">+52 998 195 4780</a></div></li>
+        <li><svg><use href="#i-pin"/></svg><div><span>Dirección</span><b>Calle 6 Norte Bis 229, Centro, Playa del Carmen, Q. R.</b></div></li>
+        <li><svg><use href="#i-clock"/></svg><div><span>Horario de atención</span><b>8:00 a.m. a 11:00 p.m.</b></div></li>
+        <li><svg><use href="#i-ig"/></svg><div><span>Instagram</span><a href="https://www.instagram.com/villamarecondos" target="_blank" rel="noopener">@villamarecondos</a></div></li>
+      </ul>
+      <div class="rv"><a class="btn btn-ghost-light" href="https://maps.app.goo.gl/1WHraNLuvLo3iVM2A?g_st=aw" target="_blank" rel="noopener"><span>Cómo llegar</span><svg width="20" height="20"><use href="#i-pin"/></svg></a></div>
+    </div>
+    <form class="book-form rv" id="bookForm" novalidate aria-labelledby="formTitulo">
+      <h3 id="formTitulo" class="sr-only">Formulario de reservación</h3>
+      <div class="field"><input id="fNombre" name="nombre" type="text" placeholder=" " autocomplete="name" required><label for="fNombre">Nombre *</label><em class="err" id="eNombre"></em></div>
+      <div class="two">
+        <div class="field has"><input id="fLlegada" name="llegada" type="date" placeholder=" "><label for="fLlegada">Llegada</label><em class="err" id="eLlegada"></em></div>
+        <div class="field has"><input id="fSalida" name="salida" type="date" placeholder=" "><label for="fSalida">Salida</label><em class="err" id="eSalida"></em></div>
+      </div>
+      <div class="two">
+        <div class="field has"><input id="fHuespedes" name="huespedes" type="number" min="1" max="20" placeholder=" " inputmode="numeric"><label for="fHuespedes">Huéspedes</label><em class="err" id="eHuespedes"></em></div>
+        <div class="field has"><select id="fHab" name="habitacion"><option>Estudio monoambiente</option><option>Apartamento</option><option selected>Aún no lo sé</option></select><label for="fHab">Habitación</label></div>
+      </div>
+      <div class="field"><textarea id="fMsg" name="mensaje" rows="3" placeholder=" "></textarea><label for="fMsg">Mensaje (opcional)</label></div>
+      <button class="btn btn-gold btn-block" type="submit" id="formBtn"><svg width="22" height="22"><use href="#i-wa"/></svg><span>Apartar mis fechas por WhatsApp</span></button>
+      <p class="form-note">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- PIE -->
+<footer class="foot">
+  <div class="foot-waves" aria-hidden="true"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60q180-50 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0V0H0Z" fill="#071A40" fill-opacity=".0"/><path d="M0 60q180-50 360 0t360 0 360 0 360 0 360 0 360 0 360 0 360 0" fill="none" stroke="#F7D27A" stroke-opacity=".5" stroke-width="2"/></svg></div>
+  <div class="foot-giant" aria-hidden="true">VILLA MARE</div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="medal medal-lg"><img src="assets/logo.png" alt="Logotipo de Villa Mare" width="80" height="80" loading="lazy"></span>
+      <p>Vive donde todos vacacionan.</p>
+    </div>
+    <nav aria-label="Enlaces del pie" class="foot-links">
+      <a href="#habitaciones">Habitaciones</a><a href="#dia">Un día en Villa Mare</a><a href="#amenidades">Amenidades</a><a href="#galeria">Galería</a><a href="#como-reservar">Cómo reservar</a><a href="#faq">Preguntas</a><a href="#reservar">Reservar</a>
+    </nav>
+    <address class="foot-addr">
+      Calle 6 Norte Bis 229, Centro<br>77710 Playa del Carmen, Quintana Roo<br>
+      <a href="tel:+529981954780">+52 998 195 4780</a><br>
+      Atención: 8:00 a 23:00<br>
+      <a href="https://www.instagram.com/villamarecondos" target="_blank" rel="noopener">@villamarecondos</a>
+    </address>
+  </div>
+  <p class="copy">© 2026 Villa Mare. Condominio hotel en Playa del Carmen.</p>
+</footer>
+
+<!-- FLOTANTES -->
+<a class="wa-float" id="waFloat" href="#reservar" data-wa data-msg="Hola Villa Mare, quiero información para reservar." aria-label="Escribir por WhatsApp a Villa Mare">
+  <svg width="30" height="30"><use href="#i-wa"/></svg>
+  <span class="wa-tip" id="waTip">¿Hablamos? Escríbenos</span>
+</a>
+<button class="totop" id="toTop" aria-label="Volver arriba">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="tt-bg" cx="24" cy="24" r="21"/><circle class="tt-fg" id="ttFg" cx="24" cy="24" r="21" pathLength="1"/></svg>
+  <svg class="tt-ico" width="20" height="20"><use href="#i-shell"/></svg>
+</button>
+
+</body>
+</html>
