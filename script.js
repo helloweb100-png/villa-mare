@@ -353,7 +353,7 @@ const WHATSAPP_NUMBER = "529981954780";
       eMedia.style.borderRadius = `${rt.toFixed(0)}px ${rt.toFixed(0)}px ${rb.toFixed(0)}px ${rb.toFixed(0)}px`;
       eMedia.style.setProperty('--sc', lerp(1.3, 1, e).toFixed(3));
       eMedia.style.setProperty('--sh', lerp(.25, .45, e).toFixed(3));
-      if (eShade) eShade.style.background = `rgba(7,26,64,${lerp(.25, .45, e).toFixed(3)})`;
+      if (eShade) eShade.style.background = `rgba(74,11,7,${lerp(.25, .45, e).toFixed(3)})`;
       if (eImg) eImg.style.transform = `scale(${lerp(1.3, 1, e).toFixed(3)})`;
       if (eText) eText.classList.toggle('show', p > .7);
     }
