@@ -21,13 +21,18 @@ const WHATSAPP_NUMBER = "529981954780";
   if (reduce) root.classList.add('rm');
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
+  /* ---------- Idioma (el selector vive en idioma.js) ---------- */
+  const L = window.VMLang || null;
+  const T = s => (L ? L.t(s) : s);
+  const isEN = () => !!L && L.lang === 'en';
+
   /* ---------- WhatsApp ---------- */
   const hasWA = /^\d{10,15}$/.test(WHATSAPP_NUMBER);
   if (!hasWA) root.classList.add('no-wa');
   const waUrl = msg => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
   function bindWA(a) {
     if (!hasWA) return;
-    a.href = waUrl(a.dataset.msg || 'Hola Villa Mare, quiero información para reservar.');
+    a.href = waUrl(a.dataset.msg || T('Hola Villa Mare, quiero información para reservar.'));
     a.target = '_blank';
     a.rel = 'noopener';
   }
@@ -50,7 +55,7 @@ const WHATSAPP_NUMBER = "529981954780";
   })();
 
   /* ---------- H1: letras escalonadas (la animación vive en CSS) ---------- */
-  (function splitH1() {
+  function splitH1() {
     const h1 = $('#h1');
     if (!h1) return;
     h1.setAttribute('aria-label', h1.textContent.trim());
@@ -73,7 +78,8 @@ const WHATSAPP_NUMBER = "529981954780";
         if (wi < words.length - 1) { tx.appendChild(document.createTextNode(' ')); i++; }
       });
     });
-  })();
+  }
+  splitH1();
 
   /* ---------- Estrellas ---------- */
   function makeStars(el, n) {
@@ -173,7 +179,9 @@ const WHATSAPP_NUMBER = "529981954780";
   /* ---------- Manifiesto: palabra por palabra ---------- */
   const mText = $('[data-words]');
   let words = [];
-  if (mText) {
+  function splitManifesto() {
+    words = [];
+    if (!mText) return;
     (function split(node) {
       Array.from(node.childNodes).forEach(n => {
         if (n.nodeType === 3) {
@@ -192,6 +200,7 @@ const WHATSAPP_NUMBER = "529981954780";
       });
     })(mText);
   }
+  splitManifesto();
 
   /* ---------- Contadores (anime.js si existe) ---------- */
   function countUp(el) {
@@ -305,7 +314,7 @@ const WHATSAPP_NUMBER = "529981954780";
     }
     if (label && label !== curLabel) {
       curLabel = label;
-      if (tideLabel) tideLabel.textContent = label;
+      if (tideLabel) tideLabel.textContent = T(label);
       if (tide) { tide.classList.add('show'); clearTimeout(labelTimer); labelTimer = setTimeout(() => tide.classList.remove('show'), 1600); }
     }
 
@@ -427,8 +436,8 @@ const WHATSAPP_NUMBER = "529981954780";
       cur = i;
       tabEls.forEach((t, k) => { t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
       seg.classList.toggle('is-es', i === 1);
-      ctaTxt.textContent = data[i].t;
-      cta.dataset.msg = data[i].m;
+      ctaTxt.textContent = T(data[i].t);
+      cta.dataset.msg = T(data[i].m);
       bindWA(cta);
       if (focus) tabEls[i].focus();
       clearTimeout(timer);
@@ -487,7 +496,8 @@ const WHATSAPP_NUMBER = "529981954780";
 
   const lb = $('#lb');
   if (lb) {
-    const items = $$('.g-item').filter(b => !b.hasAttribute('aria-hidden')).sort((a, b) => a.dataset.i - b.dataset.i);
+    const galItems = $$('.g-item').filter(b => !b.hasAttribute('aria-hidden')).sort((a, b) => a.dataset.i - b.dataset.i);
+    let items = galItems;
     const lbImg = $('#lbImg'), lbCap = $('#lbCap');
     let li = 0;
     function show(i) {
@@ -500,7 +510,8 @@ const WHATSAPP_NUMBER = "529981954780";
       lbCap.textContent = im.alt;
       setTimeout(() => lb.classList.add('ready'), 500);
     }
-    function openLb(i) {
+    function openLb(i, set) {
+      items = set || galItems;
       show(i);
       if (typeof lb.showModal === 'function') { if (!lb.open) lb.showModal(); } else lb.setAttribute('open', '');
     }
@@ -512,6 +523,14 @@ const WHATSAPP_NUMBER = "529981954780";
     gal.addEventListener('click', e => {
       const b = e.target.closest('.g-item');
       if (b) openLb(+b.dataset.i);
+    });
+    // Habitaciones: todas las fotos de cada tipo en el mismo visor
+    const roomsSec = $('#habitaciones');
+    if (roomsSec) roomsSec.addEventListener('click', e => {
+      const b = e.target.closest('.rt');
+      if (!b) return;
+      const set = $$('.rt[data-room="' + b.dataset.room + '"]', roomsSec);
+      openLb(set.indexOf(b), set);
     });
     $('#lbClose').addEventListener('click', closeLb);
     $('#lbPrev').addEventListener('click', () => show(li - 1));
@@ -538,7 +557,7 @@ const WHATSAPP_NUMBER = "529981954780";
       menuEl.classList.toggle('open', o);
       menuEl.setAttribute('aria-hidden', o ? 'false' : 'true');
       burger.setAttribute('aria-expanded', o ? 'true' : 'false');
-      burger.setAttribute('aria-label', o ? 'Cerrar menú' : 'Abrir menú');
+      burger.setAttribute('aria-label', T(o ? 'Cerrar menú' : 'Abrir menú'));
       document.body.style.overflow = o ? 'hidden' : '';
       if (o) setTimeout(() => links[0] && links[0].focus(), 120);
     }
@@ -556,6 +575,16 @@ const WHATSAPP_NUMBER = "529981954780";
     });
     window.matchMedia('(min-width: 1000px)').addEventListener('change', ev => { if (ev.matches) setOpen(false); });
   })();
+
+  /* ---------- Cambio de idioma: rehace lo que el motor había dividido en letras/palabras ---------- */
+  if (L) L.onChange(() => {
+    const h1 = $('#h1');
+    if (h1) h1.classList.add('swap');
+    splitH1();
+    splitManifesto();
+    $$('[data-wa]').forEach(bindWA);
+    req();
+  });
 
   /* ---------- Cursor ---------- */
   (function cursor() {
@@ -604,22 +633,23 @@ const WHATSAPP_NUMBER = "529981954780";
     [nombre, llegada, salida, huesp].forEach(i => i.addEventListener('input', () => setErr(i, 'e' + i.id.slice(1), '')));
     const fmt = v => {
       const [y, m, d] = v.split('-').map(Number);
-      return new Date(y, m - 1, d).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' });
+      return new Date(y, m - 1, d).toLocaleDateString(isEN() ? 'en-US' : 'es-MX', { day: 'numeric', month: 'long', year: 'numeric' });
     };
     f.addEventListener('submit', ev => {
       ev.preventDefault();
       let ok = true;
+      const en = isEN();
       const n = nombre.value.trim();
-      if (n.length < 2) { setErr(nombre, 'eNombre', 'Escribe tu nombre para saber cómo llamarte.'); ok = false; } else setErr(nombre, 'eNombre', '');
-      if (llegada.value && llegada.value < iso(today)) { setErr(llegada, 'eLlegada', 'Esa fecha ya pasó.'); ok = false; } else setErr(llegada, 'eLlegada', '');
-      if (salida.value && llegada.value && salida.value <= llegada.value) { setErr(salida, 'eSalida', 'La salida debe ser después de la llegada.'); ok = false; } else setErr(salida, 'eSalida', '');
-      if (huesp.value !== '' && (!/^\d+$/.test(huesp.value) || +huesp.value < 1 || +huesp.value > 20)) { setErr(huesp, 'eHuespedes', 'Indica de 1 a 20 huéspedes.'); ok = false; } else setErr(huesp, 'eHuespedes', '');
+      if (n.length < 2) { setErr(nombre, 'eNombre', T('Escribe tu nombre para saber cómo llamarte.')); ok = false; } else setErr(nombre, 'eNombre', '');
+      if (llegada.value && llegada.value < iso(today)) { setErr(llegada, 'eLlegada', T('Esa fecha ya pasó.')); ok = false; } else setErr(llegada, 'eLlegada', '');
+      if (salida.value && llegada.value && salida.value <= llegada.value) { setErr(salida, 'eSalida', T('La salida debe ser después de la llegada.')); ok = false; } else setErr(salida, 'eSalida', '');
+      if (huesp.value !== '' && (!/^\d+$/.test(huesp.value) || +huesp.value < 1 || +huesp.value > 20)) { setErr(huesp, 'eHuespedes', T('Indica de 1 a 20 huéspedes.')); ok = false; } else setErr(huesp, 'eHuespedes', '');
       if (!ok) { const bad = $('.field.bad input', f); if (bad) bad.focus(); return; }
       if (!hasWA) return;
-      let text = `Hola Villa Mare, soy ${n}. Quiero reservar: ${hab.value}.`;
-      if (llegada.value) text += ` Llegada: ${fmt(llegada.value)}.`;
-      if (salida.value) text += ` Salida: ${fmt(salida.value)}.`;
-      if (huesp.value) text += ` Huéspedes: ${huesp.value}.`;
+      let text = en ? `Hi Villa Mare, I'm ${n}. I'd like to book: ${hab.value}.` : `Hola Villa Mare, soy ${n}. Quiero reservar: ${hab.value}.`;
+      if (llegada.value) text += en ? ` Check-in: ${fmt(llegada.value)}.` : ` Llegada: ${fmt(llegada.value)}.`;
+      if (salida.value) text += en ? ` Check-out: ${fmt(salida.value)}.` : ` Salida: ${fmt(salida.value)}.`;
+      if (huesp.value) text += en ? ` Guests: ${huesp.value}.` : ` Huéspedes: ${huesp.value}.`;
       if (msg.value.trim()) text += ` ${msg.value.trim()}`;
       const w = window.open(waUrl(text), '_blank');
       if (w) w.opener = null; else window.location.href = waUrl(text);
