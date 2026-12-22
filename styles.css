@@ -452,8 +452,8 @@ html.js .gal-row{overflow:hidden}
 .g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 70%,rgba(74,11,7,.4));pointer-events:none}
 .g-item:hover{transform:scale(1.03)}
 .g-item:hover img{transform:scale(1.06)}
-.gal-track.cloned{animation:galL 60s linear infinite}
-.gal-row[data-dir="r"] .gal-track.cloned{animation:galR 75s linear infinite}
+.gal-track.cloned{animation:galL 92s linear infinite}
+.gal-row[data-dir="r"] .gal-track.cloned{animation:galR 110s linear infinite}
 .gal-row:hover .gal-track{animation-play-state:paused}
 @keyframes galL{to{transform:translateX(-50%)}}
 @keyframes galR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
